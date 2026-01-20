@@ -18,7 +18,7 @@ register_provider("slack", SlackProvider)
 
 def mount(session):
     """Mount Slack collaboration to an Amplifier session.
-    
+
     The provider is auto-registered on import. Tools from collab-core
     can use provider_name='slack' to access Slack functionality.
     """
