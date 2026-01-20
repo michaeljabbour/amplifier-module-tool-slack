@@ -1,19 +1,25 @@
-"""Amplifier Slack collaboration module."""
+"""Amplifier Slack collaboration module.
 
+Provides Slack integration:
+- Channels and messaging
+- File upload/download
+- User directory
+- Webhook support
+"""
+
+from amplifier_module_tool_collab_core import register_provider
 from .providers.slack import SlackProvider
 
 __all__ = ["SlackProvider", "mount"]
+
+# Register provider with core module
+register_provider("slack", SlackProvider)
 
 
 def mount(session):
     """Mount Slack collaboration to an Amplifier session.
     
-    This module extends tool-collab-core with Slack support.
-    After mounting, the collab_* tools can use provider_name='slack'.
+    The provider is auto-registered on import. Tools from collab-core
+    can use provider_name='slack' to access Slack functionality.
     """
-    # Register Slack provider with the core module
-    from amplifier_module_tool_collab_core import get_provider
-    
-    # The provider is registered when imported
-    # Tools from collab-core can now use provider_name='slack'
-    pass
+    pass  # Provider registration happens on import
