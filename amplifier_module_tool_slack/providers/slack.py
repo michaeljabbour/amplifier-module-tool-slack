@@ -7,7 +7,7 @@ import httpx
 from slack_sdk.web.async_client import AsyncWebClient
 from slack_sdk.errors import SlackApiError
 
-from amplifier_module_tool_collab_core import (
+from amplifier_collab_core import (
     CollaborationProvider,
     User,
     Channel,
